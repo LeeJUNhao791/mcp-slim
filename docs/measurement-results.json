@@ -1,0 +1,98 @@
+[
+  {
+    "snapshot": "examples/catalog200.json",
+    "sha256": "5ef7727645bd5b30cb3991847dcb0f0f245daee84be41eea88560a5d42a794e4",
+    "raw_file_bytes": 102586,
+    "tool_count": 200,
+    "method": {
+      "serialization": "UTF-8 JSON, ensure_ascii=false, compact separators; no trailing newline",
+      "estimate": "ceil(utf8_bytes / 4), independently for each measured payload",
+      "limitation": "Heuristic only: not a model tokenizer, observed context, billable tokens, or invoice."
+    },
+    "components": {
+      "direct_catalog": {
+        "utf8_bytes": 70347,
+        "estimated_tokens": 17587
+      },
+      "gateway_catalog": {
+        "utf8_bytes": 728,
+        "estimated_tokens": 182
+      },
+      "discover_request": {
+        "utf8_bytes": 127,
+        "estimated_tokens": 32
+      },
+      "discover_result": {
+        "utf8_bytes": 818,
+        "estimated_tokens": 205
+      },
+      "direct_call_request": {
+        "utf8_bytes": 104,
+        "estimated_tokens": 26
+      },
+      "wrapped_call_request": {
+        "utf8_bytes": 142,
+        "estimated_tokens": 36
+      }
+    },
+    "scenario": {
+      "direct_utf8_bytes": 70451,
+      "gateway_utf8_bytes": 1815,
+      "difference_utf8_bytes": 68636,
+      "direct_estimated_tokens": 17613,
+      "gateway_estimated_tokens": 455,
+      "assumptions": "One catalog exposure, one discovery and one call; all snapshot tools assumed allowed. Same tool result on both paths is excluded. Initialization, tools/list envelopes, history, hidden client prompts and repeated discoveries are excluded. No timing or billing claim."
+    },
+    "selected_ids": [
+      "demo/sum_numbers"
+    ]
+  },
+  {
+    "snapshot": "examples/catalog1.json",
+    "sha256": "af551bbd523c384907e41e31eae73831f158986c62e4a190c00e58f60c5de8aa",
+    "raw_file_bytes": 458,
+    "tool_count": 1,
+    "method": {
+      "serialization": "UTF-8 JSON, ensure_ascii=false, compact separators; no trailing newline",
+      "estimate": "ceil(utf8_bytes / 4), independently for each measured payload",
+      "limitation": "Heuristic only: not a model tokenizer, observed context, billable tokens, or invoice."
+    },
+    "components": {
+      "direct_catalog": {
+        "utf8_bytes": 244,
+        "estimated_tokens": 61
+      },
+      "gateway_catalog": {
+        "utf8_bytes": 728,
+        "estimated_tokens": 182
+      },
+      "discover_request": {
+        "utf8_bytes": 127,
+        "estimated_tokens": 32
+      },
+      "discover_result": {
+        "utf8_bytes": 818,
+        "estimated_tokens": 205
+      },
+      "direct_call_request": {
+        "utf8_bytes": 104,
+        "estimated_tokens": 26
+      },
+      "wrapped_call_request": {
+        "utf8_bytes": 142,
+        "estimated_tokens": 36
+      }
+    },
+    "scenario": {
+      "direct_utf8_bytes": 348,
+      "gateway_utf8_bytes": 1815,
+      "difference_utf8_bytes": -1467,
+      "direct_estimated_tokens": 87,
+      "gateway_estimated_tokens": 455,
+      "assumptions": "One catalog exposure, one discovery and one call; all snapshot tools assumed allowed. Same tool result on both paths is excluded. Initialization, tools/list envelopes, history, hidden client prompts and repeated discoveries are excluded. No timing or billing claim."
+    },
+    "selected_ids": [
+      "demo/sum_numbers"
+    ]
+  }
+]

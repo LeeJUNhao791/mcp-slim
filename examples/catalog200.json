@@ -1,0 +1,3406 @@
+{
+  "tools": [
+    {
+      "name": "sum_numbers",
+      "description": "Sum numbers: add two integers in a deterministic local demo.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "a": {
+            "type": "integer"
+          },
+          "b": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "a",
+          "b"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "echo",
+      "description": "Return the supplied text in a deterministic local demo.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "text"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_000",
+      "description": "Synthetic catalog entry 000; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_001",
+      "description": "Synthetic catalog entry 001; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_002",
+      "description": "Synthetic catalog entry 002; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_003",
+      "description": "Synthetic catalog entry 003; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_004",
+      "description": "Synthetic catalog entry 004; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_005",
+      "description": "Synthetic catalog entry 005; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_006",
+      "description": "Synthetic catalog entry 006; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_007",
+      "description": "Synthetic catalog entry 007; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_008",
+      "description": "Synthetic catalog entry 008; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_009",
+      "description": "Synthetic catalog entry 009; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_010",
+      "description": "Synthetic catalog entry 010; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_011",
+      "description": "Synthetic catalog entry 011; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_012",
+      "description": "Synthetic catalog entry 012; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_013",
+      "description": "Synthetic catalog entry 013; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_014",
+      "description": "Synthetic catalog entry 014; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_015",
+      "description": "Synthetic catalog entry 015; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_016",
+      "description": "Synthetic catalog entry 016; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_017",
+      "description": "Synthetic catalog entry 017; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_018",
+      "description": "Synthetic catalog entry 018; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_019",
+      "description": "Synthetic catalog entry 019; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_020",
+      "description": "Synthetic catalog entry 020; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_021",
+      "description": "Synthetic catalog entry 021; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_022",
+      "description": "Synthetic catalog entry 022; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_023",
+      "description": "Synthetic catalog entry 023; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_024",
+      "description": "Synthetic catalog entry 024; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_025",
+      "description": "Synthetic catalog entry 025; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_026",
+      "description": "Synthetic catalog entry 026; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_027",
+      "description": "Synthetic catalog entry 027; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_028",
+      "description": "Synthetic catalog entry 028; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_029",
+      "description": "Synthetic catalog entry 029; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_030",
+      "description": "Synthetic catalog entry 030; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_031",
+      "description": "Synthetic catalog entry 031; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_032",
+      "description": "Synthetic catalog entry 032; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_033",
+      "description": "Synthetic catalog entry 033; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_034",
+      "description": "Synthetic catalog entry 034; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_035",
+      "description": "Synthetic catalog entry 035; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_036",
+      "description": "Synthetic catalog entry 036; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_037",
+      "description": "Synthetic catalog entry 037; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_038",
+      "description": "Synthetic catalog entry 038; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_039",
+      "description": "Synthetic catalog entry 039; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_040",
+      "description": "Synthetic catalog entry 040; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_041",
+      "description": "Synthetic catalog entry 041; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_042",
+      "description": "Synthetic catalog entry 042; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_043",
+      "description": "Synthetic catalog entry 043; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_044",
+      "description": "Synthetic catalog entry 044; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_045",
+      "description": "Synthetic catalog entry 045; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_046",
+      "description": "Synthetic catalog entry 046; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_047",
+      "description": "Synthetic catalog entry 047; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_048",
+      "description": "Synthetic catalog entry 048; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_049",
+      "description": "Synthetic catalog entry 049; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_050",
+      "description": "Synthetic catalog entry 050; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_051",
+      "description": "Synthetic catalog entry 051; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_052",
+      "description": "Synthetic catalog entry 052; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_053",
+      "description": "Synthetic catalog entry 053; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_054",
+      "description": "Synthetic catalog entry 054; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_055",
+      "description": "Synthetic catalog entry 055; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_056",
+      "description": "Synthetic catalog entry 056; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_057",
+      "description": "Synthetic catalog entry 057; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_058",
+      "description": "Synthetic catalog entry 058; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_059",
+      "description": "Synthetic catalog entry 059; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_060",
+      "description": "Synthetic catalog entry 060; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_061",
+      "description": "Synthetic catalog entry 061; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_062",
+      "description": "Synthetic catalog entry 062; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_063",
+      "description": "Synthetic catalog entry 063; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_064",
+      "description": "Synthetic catalog entry 064; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_065",
+      "description": "Synthetic catalog entry 065; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_066",
+      "description": "Synthetic catalog entry 066; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_067",
+      "description": "Synthetic catalog entry 067; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_068",
+      "description": "Synthetic catalog entry 068; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_069",
+      "description": "Synthetic catalog entry 069; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_070",
+      "description": "Synthetic catalog entry 070; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_071",
+      "description": "Synthetic catalog entry 071; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_072",
+      "description": "Synthetic catalog entry 072; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_073",
+      "description": "Synthetic catalog entry 073; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_074",
+      "description": "Synthetic catalog entry 074; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_075",
+      "description": "Synthetic catalog entry 075; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_076",
+      "description": "Synthetic catalog entry 076; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_077",
+      "description": "Synthetic catalog entry 077; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_078",
+      "description": "Synthetic catalog entry 078; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_079",
+      "description": "Synthetic catalog entry 079; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_080",
+      "description": "Synthetic catalog entry 080; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_081",
+      "description": "Synthetic catalog entry 081; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_082",
+      "description": "Synthetic catalog entry 082; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_083",
+      "description": "Synthetic catalog entry 083; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_084",
+      "description": "Synthetic catalog entry 084; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_085",
+      "description": "Synthetic catalog entry 085; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_086",
+      "description": "Synthetic catalog entry 086; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_087",
+      "description": "Synthetic catalog entry 087; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_088",
+      "description": "Synthetic catalog entry 088; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_089",
+      "description": "Synthetic catalog entry 089; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_090",
+      "description": "Synthetic catalog entry 090; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_091",
+      "description": "Synthetic catalog entry 091; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_092",
+      "description": "Synthetic catalog entry 092; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_093",
+      "description": "Synthetic catalog entry 093; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_094",
+      "description": "Synthetic catalog entry 094; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_095",
+      "description": "Synthetic catalog entry 095; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_096",
+      "description": "Synthetic catalog entry 096; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_097",
+      "description": "Synthetic catalog entry 097; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_098",
+      "description": "Synthetic catalog entry 098; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_099",
+      "description": "Synthetic catalog entry 099; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_100",
+      "description": "Synthetic catalog entry 100; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_101",
+      "description": "Synthetic catalog entry 101; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_102",
+      "description": "Synthetic catalog entry 102; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_103",
+      "description": "Synthetic catalog entry 103; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_104",
+      "description": "Synthetic catalog entry 104; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_105",
+      "description": "Synthetic catalog entry 105; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_106",
+      "description": "Synthetic catalog entry 106; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_107",
+      "description": "Synthetic catalog entry 107; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_108",
+      "description": "Synthetic catalog entry 108; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_109",
+      "description": "Synthetic catalog entry 109; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_110",
+      "description": "Synthetic catalog entry 110; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_111",
+      "description": "Synthetic catalog entry 111; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_112",
+      "description": "Synthetic catalog entry 112; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_113",
+      "description": "Synthetic catalog entry 113; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_114",
+      "description": "Synthetic catalog entry 114; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_115",
+      "description": "Synthetic catalog entry 115; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_116",
+      "description": "Synthetic catalog entry 116; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_117",
+      "description": "Synthetic catalog entry 117; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_118",
+      "description": "Synthetic catalog entry 118; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_119",
+      "description": "Synthetic catalog entry 119; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_120",
+      "description": "Synthetic catalog entry 120; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_121",
+      "description": "Synthetic catalog entry 121; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_122",
+      "description": "Synthetic catalog entry 122; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_123",
+      "description": "Synthetic catalog entry 123; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_124",
+      "description": "Synthetic catalog entry 124; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_125",
+      "description": "Synthetic catalog entry 125; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_126",
+      "description": "Synthetic catalog entry 126; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_127",
+      "description": "Synthetic catalog entry 127; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_128",
+      "description": "Synthetic catalog entry 128; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_129",
+      "description": "Synthetic catalog entry 129; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_130",
+      "description": "Synthetic catalog entry 130; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_131",
+      "description": "Synthetic catalog entry 131; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_132",
+      "description": "Synthetic catalog entry 132; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_133",
+      "description": "Synthetic catalog entry 133; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_134",
+      "description": "Synthetic catalog entry 134; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_135",
+      "description": "Synthetic catalog entry 135; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_136",
+      "description": "Synthetic catalog entry 136; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_137",
+      "description": "Synthetic catalog entry 137; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_138",
+      "description": "Synthetic catalog entry 138; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_139",
+      "description": "Synthetic catalog entry 139; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_140",
+      "description": "Synthetic catalog entry 140; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_141",
+      "description": "Synthetic catalog entry 141; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_142",
+      "description": "Synthetic catalog entry 142; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_143",
+      "description": "Synthetic catalog entry 143; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_144",
+      "description": "Synthetic catalog entry 144; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_145",
+      "description": "Synthetic catalog entry 145; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_146",
+      "description": "Synthetic catalog entry 146; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_147",
+      "description": "Synthetic catalog entry 147; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_148",
+      "description": "Synthetic catalog entry 148; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_149",
+      "description": "Synthetic catalog entry 149; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_150",
+      "description": "Synthetic catalog entry 150; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_151",
+      "description": "Synthetic catalog entry 151; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_152",
+      "description": "Synthetic catalog entry 152; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_153",
+      "description": "Synthetic catalog entry 153; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_154",
+      "description": "Synthetic catalog entry 154; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_155",
+      "description": "Synthetic catalog entry 155; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_156",
+      "description": "Synthetic catalog entry 156; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_157",
+      "description": "Synthetic catalog entry 157; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_158",
+      "description": "Synthetic catalog entry 158; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_159",
+      "description": "Synthetic catalog entry 159; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_160",
+      "description": "Synthetic catalog entry 160; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_161",
+      "description": "Synthetic catalog entry 161; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_162",
+      "description": "Synthetic catalog entry 162; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_163",
+      "description": "Synthetic catalog entry 163; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_164",
+      "description": "Synthetic catalog entry 164; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_165",
+      "description": "Synthetic catalog entry 165; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_166",
+      "description": "Synthetic catalog entry 166; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_167",
+      "description": "Synthetic catalog entry 167; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_168",
+      "description": "Synthetic catalog entry 168; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_169",
+      "description": "Synthetic catalog entry 169; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_170",
+      "description": "Synthetic catalog entry 170; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_171",
+      "description": "Synthetic catalog entry 171; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_172",
+      "description": "Synthetic catalog entry 172; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_173",
+      "description": "Synthetic catalog entry 173; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_174",
+      "description": "Synthetic catalog entry 174; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_175",
+      "description": "Synthetic catalog entry 175; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_176",
+      "description": "Synthetic catalog entry 176; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_177",
+      "description": "Synthetic catalog entry 177; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_178",
+      "description": "Synthetic catalog entry 178; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_179",
+      "description": "Synthetic catalog entry 179; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_180",
+      "description": "Synthetic catalog entry 180; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_181",
+      "description": "Synthetic catalog entry 181; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_182",
+      "description": "Synthetic catalog entry 182; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_183",
+      "description": "Synthetic catalog entry 183; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_184",
+      "description": "Synthetic catalog entry 184; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_185",
+      "description": "Synthetic catalog entry 185; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_186",
+      "description": "Synthetic catalog entry 186; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_187",
+      "description": "Synthetic catalog entry 187; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_188",
+      "description": "Synthetic catalog entry 188; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_189",
+      "description": "Synthetic catalog entry 189; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_190",
+      "description": "Synthetic catalog entry 190; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_191",
+      "description": "Synthetic catalog entry 191; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_192",
+      "description": "Synthetic catalog entry 192; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_193",
+      "description": "Synthetic catalog entry 193; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_194",
+      "description": "Synthetic catalog entry 194; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_195",
+      "description": "Synthetic catalog entry 195; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_196",
+      "description": "Synthetic catalog entry 196; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "synthetic_197",
+      "description": "Synthetic catalog entry 197; returns its index and supplied value. This is test data, not a real service capability.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Sample input echoed unchanged by the synthetic fixture."
+          }
+        },
+        "required": [
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "timeout_seconds": 10,
+  "servers": [
+    {
+      "id": "demo",
+      "command": ["python", "-u", "demo_server.py"],
+      "allow": ["sum_numbers", "echo"]
+    }
+  ]
+}

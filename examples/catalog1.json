@@ -1,0 +1,24 @@
+{
+  "tools": [
+    {
+      "name": "sum_numbers",
+      "description": "Sum numbers: add two integers in a deterministic local demo.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "a": {
+            "type": "integer"
+          },
+          "b": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "a",
+          "b"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ]
+}
