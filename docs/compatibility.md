@@ -25,6 +25,22 @@ tool selection, API cost, remote transport, production workload or task quality.
 The lightweight example above is additional coverage, not one of the two
 existing SDK-service checks. Tests do not import MCP-VCR transport code.
 
+## Codex CLI startup regression
+
+An actual Codex CLI attempt against revision `22567a9` failed at initial
+`tools/list` with JSON-RPC `-32602`: the gateway rejected every nonempty params
+object. The previous SDK-client tests sent `{}` and missed this boundary.
+The client log records the rejection but does not contain the request body;
+it does not prove which optional field Codex sent.
+
+Regression tests reproduced that exact rejection with `cursor: null`, an empty
+cursor, and optional request metadata. The gateway now accepts omitted params,
+`{}`, and null/empty first-page cursors, including an optional `_meta` object.
+Metadata is ignored; nonempty or incorrectly typed cursors and unknown params
+remain errors. A real stdio subprocess test includes `cursor: null`.
+The complete suite now has 30 tests. A fresh actual Codex CLI retry is separate
+acceptance work; the regression tests alone do not establish that it succeeded.
+
 ## Reproduce with your local checkouts
 
 Use the revisions above and install `mcp==2.3.0` only in the environment that

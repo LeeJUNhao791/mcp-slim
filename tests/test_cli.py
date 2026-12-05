@@ -56,6 +56,7 @@ class CliTests(unittest.TestCase):
         with StdioClient([sys.executable, "-m", "mcp_slim", "wrap", "--config", str(self.config())], timeout=3, cwd=ROOT) as client:
             client.initialize()
             self.assertEqual(len(client.list_tools()), 2)
+            self.assertEqual(len(client.request("tools/list", {"cursor": None})["tools"]), 2)
             result = client.request("tools/call", {"name": "call_tool", "arguments": {"tool": "demo/echo", "arguments": {"n": 5}}})
             self.assertEqual(result["structuredContent"]["arguments"], {"n": 5})
         self.assertEqual(client.process.returncode, 0)

@@ -106,7 +106,8 @@ backend startup fails the whole gateway. It never silently drops a server.
 
 - Supports the common stdio tools subset of MCP `2024-11-05`, `2025-03-26`,
   `2025-06-18` and `2025-11-25`, with negotiation. Upstream listing has one page
-  containing the two fixed tools; downstream listing follows up to 1,000 pages.
+  containing the two fixed tools; an absent, null or empty cursor selects it.
+  Nonempty cursors are rejected. Downstream listing follows up to 1,000 pages.
 - Preserves the backend tool result object, including `isError`, text/media,
   `structuredContent` and `_meta`. Backend JSON-RPC errors retain their original
   error object in `error.data.backend_error`.

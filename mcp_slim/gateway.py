@@ -136,8 +136,9 @@ class Gateway:
         if self.state != "ready":
             raise RpcError(-32002, "Send initialize then notifications/initialized first")
         if method == "tools/list":
-            if params:
-                raise RpcError(-32602, "The two-tool catalog has one page; no cursor is valid")
+            if (set(params) - {"cursor", "_meta"} or params.get("cursor") not in (None, "")
+                    or not isinstance(params.get("_meta", {}), dict)):
+                raise RpcError(-32602, "Unknown cursor or invalid tools/list parameters")
             return {"tools": PUBLIC_TOOLS}
         if method != "tools/call":
             raise RpcError(-32601, "Method not found")

@@ -140,6 +140,30 @@ class GatewayTests(unittest.TestCase):
             self.assertEqual(self.call(gateway, "call_tool", {"tool": "one/echo", "arguments": []})["error"]["code"], -32602)
             self.assertIsNone(gateway.handle({"jsonrpc": "2.0", "method": "tools/call", "params": {"name": "discover_tools", "arguments": {"query": ""}}}))
 
+    def test_first_tool_page_accepts_absent_empty_null_cursor_and_request_metadata(self):
+        with Gateway(self.config([])) as gateway:
+            self.ready(gateway)
+            request = {"jsonrpc": "2.0", "id": 3, "method": "tools/list"}
+            variants = [request, {**request, "params": {}}, {**request, "params": {"cursor": None}},
+                        {**request, "params": {"cursor": ""}},
+                        {**request, "params": {"cursor": None, "_meta": {"progressToken": "list-3"}}}]
+            for variant in variants:
+                with self.subTest(request=variant):
+                    response = gateway.handle(variant)
+                    self.assertIn("result", response)
+                    self.assertEqual([tool["name"] for tool in response["result"]["tools"]], ["discover_tools", "call_tool"])
+                    self.assertNotIn("nextCursor", response["result"])
+
+    def test_first_tool_page_rejects_unknown_cursor_and_invalid_parameters(self):
+        with Gateway(self.config([])) as gateway:
+            self.ready(gateway)
+            invalid = [{"cursor": "next"}, {"cursor": 0}, {"cursor": False}, {"cursor": []},
+                       {"cursor": {}}, {"unexpected": True}, {"_meta": []}, None]
+            for params in invalid:
+                with self.subTest(params=params):
+                    response = gateway.handle({"jsonrpc": "2.0", "id": 3, "method": "tools/list", "params": params})
+                    self.assertEqual(response["error"]["code"], -32602)
+
     def test_configuration_rejects_shell_strings_duplicates_and_unknown_fields(self):
         invalid = [{"id": "x", "command": "python server.py"}, server("a/b"), {**server(), "allow": "echo"}, {**server(), "allowed": ["echo"]}]
         for entry in invalid:
