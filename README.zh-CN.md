@@ -18,6 +18,14 @@ Python 3.11+，仅使用标准库，不需要安装依赖、模型账号或 API 
 本项目不宣称首创、通用兼容、节省 95% 账单或零重启；已有工具延迟加载能力的
 客户端可能不需要再加网关。
 
+## 从真实流程开始
+
+[五分钟源码上手](docs/five-minute-guide.zh-CN.md) · [首次使用反馈](docs/feedback-template.md)
+
+![真实 Codex 业务调用的剪辑转录渲染，不是现场录屏](docs/assets/business-demo.gif)
+
+通过 Slim 完成真实 WebRTC 归档比较和打包 Skill 审计。15 秒是剪辑转录动画长度；实际任务耗时 52.34 秒、56.75 秒。[输入、源码版本和证据边界](docs/five-minute-guide.zh-CN.md#本次真实运行证明了什么)。
+
 ## 下载并运行
 
 [下载源码 ZIP](https://github.com/LeeJUNhao791/mcp-slim/archive/refs/heads/main.zip)，
