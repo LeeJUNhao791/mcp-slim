@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "recordedOn": "2026-12-06",
+  "media": {
+    "path": "business-demo.gif",
+    "sha256": "85be49dc7255cbf20d159dcb8062036ea0afd133d9728b2f5b524d1cdbe69834",
+    "bytes": 198269,
+    "width": 1280,
+    "height": 720,
+    "frames": 5,
+    "durationSeconds": 15,
+    "capture": "Edited transcript rendering from real accepted events; not live screen capture",
+    "normalizedEventDisplay": "Displayed tool labels are condensed event excerpts, not shell commands"
+  },
+  "sourceRevisions": {
+    "mcp-slim": "ec7be8985349a23360a9b1eb7972231f1119a5dd",
+    "aar-diff": "9ec1d67b25a151e5ad8ce5fcf383d54063435389",
+    "skillgate": "cd87a0ac9f92b609520c319fc5097fa5ff880578"
+  },
+  "inputs": {
+    "archives": [
+      {
+        "sha256": "b111c1237823b73ee7c0aa777de54030b986e3a3ce4dc839c159d40498c9f273",
+        "bytes": 35289957,
+        "url": "https://repo.maven.apache.org/maven2/io/github/webrtc-sdk/android/104.5112.10/android-104.5112.10.aar",
+        "name": "android-104.5112.10.aar"
+      },
+      {
+        "sha256": "0a1627b1a48c2bc17d9a40d62fc47bd45166f44a311e95917f147c402de379b0",
+        "bytes": 49147033,
+        "url": "https://repo.maven.apache.org/maven2/io/github/webrtc-sdk/android/150.7871.01/android-150.7871.01.aar",
+        "name": "android-150.7871.01.aar"
+      }
+    ],
+    "skill": {
+      "repo": "skillgate",
+      "directory": "skills/skillgate",
+      "host": "codex",
+      "files_sha256": {
+        "references/gates.md": "9964b430e51e8e3558741a7684b520847fca2402809776f2963aa471772782c4",
+        "SKILL.md": "dc3543b9f704e8a77dff7b69e6d5e16d8a43e0b543017e47e2cefe211999a432"
+      },
+      "package_sha256": "6dbb8977725d6c4e687cbd81eb7edf1530539e852d0ac650a0837719f96843b7"
+    }
+  },
+  "environment": {
+    "codex_cli_version": "codex-cli 0.174.0-alpha.17",
+    "sdk_python_version": "Python 3.11.4",
+    "sdk_version": "2.3.0",
+    "gateway_python": "3.11.4",
+    "approval": "Built-in approve-for-me; per-run workspace-write automatic review",
+    "global_config_edit": false,
+    "unrestricted_flags": false,
+    "new_paid_api_keys": false
+  },
+  "actualCodexWallSeconds": {
+    "aar": 52.33849570000166,
+    "skill": 56.75345099999686
+  },
+  "businessResults": {
+    "aar": {
+      "task": "Assess upgrading io.github.webrtc-sdk:android from 104.5112.10 to 150.7871.01 using the two specified AAR archives.",
+      "tool_calls_succeeded": true,
+      "business_status": "breaking; static compatibility does not support a drop-in upgrade",
+      "exit_code": 1,
+      "breaking_count": 87,
+      "warning_count": 0,
+      "additive_count": 307,
+      "dimensions": {
+        "jvm_api": "breaking",
+        "native_jni": "breaking",
+        "page_size_16kb": "compatible",
+        "manifest": "compatible"
+      },
+      "three_concrete_breaking_examples": [
+        "AudioProcessingFactory.createNative changed from ()J to (J)J, adding an abstract interface method that breaks existing implementors.",
+        "AudioDeviceModule.getNative(J)J was added as an abstract interface method, breaking existing implementors.",
+        "RtpTransceiver.setCodecPreferences changed its return type from void to RtcError."
+      ],
+      "limitations": "This is a static archive comparison. It does not verify runtime execution, JNI RegisterNatives bindings, ProGuard/R8 rules, device acceptance, production behavior, tokens, or billing."
+    },
+    "skill": {
+      "task": "Audit the local packaged SkillGate skill for Codex",
+      "controlled_error_observed": true,
+      "controlled_error_message": "Error executing tool skillgate_audit: [E_INPUT_INVALID] Target skill directory does not exist.",
+      "recovery_succeeded": true,
+      "tool_calls_succeeded": 2,
+      "business_status": "pass",
+      "exit_code": 0,
+      "target_name": "skillgate",
+      "package_sha256": "6dbb8977725d6c4e687cbd81eb7edf1530539e852d0ac650a0837719f96843b7",
+      "file_count": 2,
+      "errors": 0,
+      "warnings": 0,
+      "not_checked_count": 58,
+      "gates": {
+        "pack": "pass",
+        "poison": "pass",
+        "host": "pass",
+        "trial": "not_run",
+        "provenance": "not_run"
+      },
+      "limitations": [
+        "Static audit pass does not establish Codex host loading, command trial, provenance verification, runtime safety, production readiness, token usage, or billing proof.",
+        "The checks are bounded heuristics; strict network checking was disabled."
+      ]
+    }
+  },
+  "observedCodexCalls": {
+    "aar": {
+      "successful_discoveries": 1,
+      "successful_business_calls": 1,
+      "controlled_failed_business_calls": 0
+    },
+    "skill": {
+      "successful_discoveries": 1,
+      "successful_business_calls": 1,
+      "controlled_failed_business_calls": 1
+    }
+  },
+  "modelFinalFieldNote": "businessResults.skill.tool_calls_succeeded=2 includes discovery plus the valid audit; observed successful business audits=1, controlled failed audits=1.",
+  "resultPreservation": {
+    "directWrappedEquality": true,
+    "codexRecordedContentEquality": true,
+    "archiveResultCompactUtf8Bytes": 466841
+  },
+  "reproduction": "../five-minute-guide.md",
+  "transcript": "business-transcript.json",
+  "publishedFileHashes": {
+    "business-transcript.json": "abb082b49ab436f15cde30c108d3fab971a944e9237eea6b67f59d7d85058c86"
+  },
+  "sourceAcceptanceRecordSha256": "06e5821983720a56fa60c507e839af59fd0f56963cfc1866be9f1f746f1d30b0",
+  "rendererSha256": "f81d0d5ccfd07475898c164d38ceda2a4b5f2732d952db2d15e14d8d5ad42603",
+  "limits": [
+    "Two real fixed public AARs and one real packaged skill; finite Windows stdio evidence only.",
+    "Complete recorded Codex content and structured_content match direct results. Codex event shape omits isError; its failed/completed statuses reflect the observed backend outcomes.",
+    "No event payload truncation observed by full equality; internal model-visible tool truncation is not independently observable.",
+    "Process wall times include startup, host context, automatic approval review and model work; they are not gateway benchmarks.",
+    "Catalog/discovery/call payload sizes are not token or billing savings. Large business results are preserved, not compressed.",
+    "AAR breaking/exit 1 is a successful analysis with a negative compatibility outcome; no drop-in upgrade approval.",
+    "Skill pass applies to static Pack/Poison/Host checks; 58 not_checked entries, trial and provenance not_run.",
+    "No runtime, device, physical-host loading, security certification or production acceptance.",
+    "This is an edited transcript rendering, not an unedited screen recording. Public paths are placeholders. Integrity hashes do not authenticate provenance."
+  ]
+}

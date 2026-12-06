@@ -19,6 +19,14 @@ and [MCPProxy](https://github.com/smart-mcp-proxy/mcpproxy-go).
 MCP Slim makes no novelty, universal compatibility, 95% billing savings, or
 zero-restart claim. Clients that already defer tools may need no gateway.
 
+## Start with a real workflow
+
+[Five-minute source guide](docs/five-minute-guide.md) · [First-use feedback](docs/feedback-template.md)
+
+![Edited transcript rendering of actual Codex business calls; not a live screen recording](docs/assets/business-demo.gif)
+
+Real WebRTC archive comparison and a packaged Skill audit through Slim. This is a 15-second edited transcript rendering; the actual tasks took 52.34 s and 56.75 s. [Inputs, source revisions and evidence limits](docs/five-minute-guide.md#what-the-actual-run-established).
+
 ## Try it from source
 
 [Download source ZIP](https://github.com/LeeJUNhao791/mcp-slim/archive/refs/heads/main.zip),
