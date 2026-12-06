@@ -1,6 +1,12 @@
 # MCP Slim
 
+[![CI](https://github.com/LeeJUNhao791/mcp-slim/actions/workflows/ci.yml/badge.svg)](https://github.com/LeeJUNhao791/mcp-slim/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/LeeJUNhao791/mcp-slim?include_prereleases)](https://github.com/LeeJUNhao791/mcp-slim/releases)
+[![MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 [中文](README.zh-CN.md) · [Measurement method](docs/measurements.md) · [Compatibility](docs/compatibility.md)
+
+Preview **0.1.0-preview.1** — see [CHANGELOG.md](CHANGELOG.md).
 
 Audit a saved MCP `tools/list` catalog, then optionally route trusted local
 stdio servers through exactly two tools: **`discover_tools`** and **`call_tool`**.
@@ -35,6 +41,14 @@ Every `--out` creates a **new file**; existing files cause exit 2 and stay intac
 Omit `--out` to write JSON to stdout. The 200-tool catalog is explicitly synthetic.
 
 ## Connect an MCP client
+
+On **2026-12-06**, an actual Windows Codex CLI run completed `discover_tools`
+followed by `call_tool` with the included demo, returned sum **7** for `2 + 5`,
+and exited 0. That run used `--approve-for-me` with temporary workspace-write
+automatic review and per-run MCP settings; it did not change global settings.
+This verifies that specific client/demo configuration, not arbitrary hosts or
+approval modes. The earlier startup failure and fix for optional first-page
+cursors are recorded in [compatibility evidence](docs/compatibility.md#codex-cli-startup-regression).
 
 Copy [examples/client-config.json](examples/client-config.json) into your client's
 MCP configuration, replacing both paths with actual absolute paths. Forward

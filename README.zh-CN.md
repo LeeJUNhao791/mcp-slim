@@ -1,6 +1,12 @@
 # MCP Slim
 
+[![CI](https://github.com/LeeJUNhao791/mcp-slim/actions/workflows/ci.yml/badge.svg)](https://github.com/LeeJUNhao791/mcp-slim/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/LeeJUNhao791/mcp-slim?include_prereleases)](https://github.com/LeeJUNhao791/mcp-slim/releases)
+[![MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 [English](README.md) · [测量方法](docs/measurements.md) · [兼容性记录](docs/compatibility.md)
+
+预览版 **0.1.0-preview.1**，参见 [更新说明](CHANGELOG.md)。
 
 审计保存下来的 MCP `tools/list` 工具目录，也可以把可信本地 stdio 服务接到
 两个固定工具后面：**`discover_tools`** 和 **`call_tool`**。
@@ -33,6 +39,13 @@ python -m mcp_slim compare examples/catalog200.json --query "sum numbers" --call
 不传 `--out` 时输出 JSON 到标准输出。200 工具目录明确属于合成测试数据。
 
 ## 接入客户端
+
+**2026-12-06**，Windows 上实际 Codex CLI 已完成 `discover_tools` → `call_tool`，
+调用随附示例的 `2 + 5` 返回 **7**，进程退出码为 0。此次使用
+`--approve-for-me`，临时采用 workspace-write 自动审阅和单次 MCP 配置，
+没有修改全局设置。该结果仅覆盖这次客户端、示例及审批配置，不代表任意
+客户端或审批模式都兼容。首次启动失败及可选首页游标修复见
+[兼容性记录](docs/compatibility.md#codex-cli-startup-regression)。
 
 参考 [examples/client-config.json](examples/client-config.json)，替换两个占位路径。
 Windows JSON 路径可以使用 `/`。如果客户端找不到 `python`，把 `command`

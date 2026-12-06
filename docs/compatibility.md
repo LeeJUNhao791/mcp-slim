@@ -38,8 +38,32 @@ cursor, and optional request metadata. The gateway now accepts omitted params,
 `{}`, and null/empty first-page cursors, including an optional `_meta` object.
 Metadata is ignored; nonempty or incorrectly typed cursors and unknown params
 remain errors. A real stdio subprocess test includes `cursor: null`.
-The complete suite now has 30 tests. A fresh actual Codex CLI retry is separate
-acceptance work; the regression tests alone do not establish that it succeeded.
+The complete suite has 30 tests. The startup correction was committed at
+`e97d35a`; the observed client result below is separate from those regressions.
+
+### Actual Codex CLI check, 2026-12-06
+
+A fresh **Windows Codex CLI** run against `e97d35a` completed the included local
+demo workflow and exited **0**. The actual event stream records:
+
+1. `discover_tools` with `{"query":"sum"}` completed and returned
+   `demo/sum_numbers` with its input schema.
+2. `call_tool` with `{"tool":"demo/sum_numbers","arguments":{"a":2,"b":5}}`
+   completed with `error: null` and CLI event `structured_content: {"sum":7}`.
+3. The turn completed; the process exit record was `exit_code: 0`.
+
+The recorded invocation used built-in `--approve-for-me`, temporary
+workspace-write automatic review, and per-run MCP command settings. It did not
+edit global client configuration. Earlier unsuccessful attempts and the
+successful event stream are retained privately; no machine paths, chat IDs or
+raw client logs are committed. The first failure remains part of the record.
+
+This proves discovery followed by one deterministic tool invocation under that
+specific host, approval configuration and included allow-listed demo. It does
+not establish arbitrary-host/approval-mode compatibility, a production workflow,
+model quality, or billing savings. The subsequent preview change only updates
+the reported version label to `0.1.0-preview.1`; this actual-client check was run
+on the functionally identical pre-label revision stated above.
 
 ## Reproduce with your local checkouts
 

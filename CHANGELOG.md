@@ -1,0 +1,38 @@
+# Changelog
+
+## 0.1.0-preview.1 — 2026-12-06
+
+Initial source preview; Python 3.11+ standard library only.
+
+### Added
+
+- Saved `tools/list` catalog audit with original-byte measurements and a
+  documented compact UTF-8 bytes/4 heuristic.
+- Offline direct/gateway comparison including discovery request/result and
+  call-envelope overhead, with full measured payloads and synthetic examples.
+- Local stdio gateway exposing only `discover_tools` and `call_tool`, namespaced
+  tool IDs and fixed exact allow lists that default to empty.
+- Persistent backend initialization, paginated discovery, bounded transport
+  waits, result pass-through, bilingual documentation and cross-platform CI jobs.
+
+### Fixed
+
+- Initial `tools/list` accepts omitted/empty params and null/empty first-page
+  cursors with optional request metadata. Nonempty or invalid cursors remain
+  rejected. This corrects a startup failure found with an actual Codex client.
+
+### Verification
+
+- 30 local standard-library tests, including real subprocess protocol checks.
+- Existing aar-diff and SkillGate stdio services retained original schemas and
+  complete results in direct/wrapped comparisons; see dated compatibility record.
+- On 2026-12-06 a Windows Codex CLI run using temporary `--approve-for-me`
+  settings completed discovery and the included `2 + 5` call, returned sum 7,
+  and exited 0. This is a limited host/demo check, not universal compatibility.
+
+### Preview limits
+
+The directory and configuration are fixed per process; changes require restart.
+Backend JSON Schemas pass through without complete schema validation. No HTTP,
+OAuth, hot reload or arbitrary code-execution tool is provided. Payload estimates
+are not model token counts or invoices, and no billing savings are promised.
