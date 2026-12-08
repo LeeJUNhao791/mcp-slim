@@ -6,7 +6,7 @@
 
 [English](README.md) · [测量方法](docs/measurements.md) · [兼容性记录](docs/compatibility.md)
 
-预览版 **0.1.0-preview.1**，参见 [更新说明](CHANGELOG.md)。
+预览版 [**0.1.0-preview.1**](https://github.com/LeeJUNhao791/mcp-slim/releases/tag/v0.1.0-preview.1)，参见 [更新说明](CHANGELOG.md)。
 
 审计保存下来的 MCP `tools/list` 工具目录，也可以把可信本地 stdio 服务接到
 两个固定工具后面：**`discover_tools`** 和 **`call_tool`**。

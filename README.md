@@ -6,7 +6,7 @@
 
 [中文](README.zh-CN.md) · [Measurement method](docs/measurements.md) · [Compatibility](docs/compatibility.md)
 
-Preview **0.1.0-preview.1** — see [CHANGELOG.md](CHANGELOG.md).
+Preview [**0.1.0-preview.1**](https://github.com/LeeJUNhao791/mcp-slim/releases/tag/v0.1.0-preview.1) — see [CHANGELOG.md](CHANGELOG.md).
 
 Audit a saved MCP `tools/list` catalog, then optionally route trusted local
 stdio servers through exactly two tools: **`discover_tools`** and **`call_tool`**.
