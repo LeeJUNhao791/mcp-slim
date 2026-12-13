@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.0-preview.2 — 2026-12-13
+
+Documentation, workflow onboarding, and community template updates (no breaking runtime or protocol changes).
+
+### Added
+
+- Five-minute real-workflow onboarding guides (`docs/five-minute-guide.md`, `docs/five-minute-guide.zh-CN.md`) and edited 15-second business call transcript demo (`docs/assets/business-demo.gif`). [#1](https://github.com/LeeJUNhao791/mcp-slim/pull/1)
+- Focused GitHub Issue and Pull Request templates under `.github/`. [#2](https://github.com/LeeJUNhao791/mcp-slim/pull/2)
+- Direct preview release links in both READMEs. [#3](https://github.com/LeeJUNhao791/mcp-slim/pull/3)
+
 ## 0.1.0-preview.1 — 2026-12-06
 
 Initial source preview; Python 3.11+ standard library only.
