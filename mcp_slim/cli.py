@@ -34,7 +34,7 @@ def serve(gateway):
 
 def parser():
     result = argparse.ArgumentParser(prog="mcp-slim", description="Audit saved tool catalogs or wrap trusted local MCP stdio backends.")
-    result.add_argument("--version", action="version", version=__version__)
+    result.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
     commands = result.add_subparsers(dest="command", required=True)
     audit = commands.add_parser("audit", help="Measure saved tools/list JSON; never execute tools")
     audit.add_argument("snapshot", type=Path)

@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.1.0] - 2026-12-28
+
+First stable SemVer source release promoted from `v0.1.0-preview.2` (Python 3.11+ standard library only, zero runtime dependencies).
+
+### Changed
+
+- Promoted package version from `0.1.0-preview.1` / `v0.1.0-preview.2` to stable `0.1.0`; `python -m mcp_slim --version` now prints `mcp-slim 0.1.0`.
+- Updated `README.md` and `README.zh-CN.md` release badges and headers to target stable `v0.1.0` (`/releases/latest`) and aligned both bilingual READMEs to exact line-for-line parity.
+- Added a CLI `--version` regression test in `tests/test_cli.py`.
+
+### Verification
+
+- Offline verification passed with the full local standard-library unittest suite (`python -B -m unittest discover -s tests -v`, 31 tests) and Python bytecode compilation checks (`py_compile` on `mcp_slim/*.py`, `server.py`, and `examples/demo_server.py`).
+- Earlier live Windows Codex CLI and external SDK-backed server compatibility runs remain documented with their dated scopes and limitations in `docs/compatibility.md`; no live external hosts were re-tested during this offline release promotion.
+
 ## 0.1.0-preview.2 — 2026-12-13
 
 Documentation, workflow onboarding, and community template updates (no breaking runtime or protocol changes).

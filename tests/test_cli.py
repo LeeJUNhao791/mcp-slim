@@ -27,6 +27,11 @@ class CliTests(unittest.TestCase):
         path.write_text(json.dumps({"servers": [{"id": "demo", "command": command or [sys.executable, "-u", str(ROOT / "tests/fixture_server.py")], "allow": ["echo"]}]}), encoding="utf-8")
         return path
 
+    def test_version_output(self):
+        result = self.run_cli("--version")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(result.stdout.decode("utf-8").strip(), "mcp-slim 0.1.0")
+
     def test_audit_stdout_and_exclusive_output(self):
         result = self.run_cli("audit", self.snapshot)
         self.assertEqual(result.returncode, 0, result.stderr)
